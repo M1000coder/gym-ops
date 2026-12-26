@@ -1,0 +1,26 @@
+{
+  "name": "gym-ops",
+  "tagline": "Gym Ops for small business \u2014 local-first, offline automation and AI agents for planning, tracking, reminders and follow-up, with humans in charge.",
+  "topics": [
+    "gym-ops",
+    "business",
+    "automation",
+    "ai-agents",
+    "local-first",
+    "offline"
+  ],
+  "agents": [
+    {
+      "name": "gym-ops-planner",
+      "role": "Plan the day, week and priorities"
+    },
+    {
+      "name": "gym-ops-tracker",
+      "role": "Track status, stock, money and deadlines"
+    },
+    {
+      "name": "gym-ops-follow-up",
+      "role": "Draft reminders and follow-up messages for human approval"
+    }
+  ]
+}
