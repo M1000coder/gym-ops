@@ -1,0 +1,186 @@
+[
+ {
+  "name": "Monthly member revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Members",
+    "default": 640.0
+   },
+   {
+    "label": "Fee (\u20ac)",
+    "default": 39.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Churn rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Cancelled",
+    "default": 28.0
+   },
+   {
+    "label": "Members start",
+    "default": 668.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Member lifetime months",
+  "unit": "months",
+  "fields": [
+   {
+    "label": "Churn monthly (%)",
+    "default": 4.2
+   }
+  ],
+  "expr": "100/a"
+ },
+ {
+  "name": "Lifetime value",
+  "unit": "\u20ac",
+  "fields": [
+   {
+    "label": "Fee (\u20ac)",
+    "default": 39.0
+   },
+   {
+    "label": "Lifetime months",
+    "default": 24.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 70.0
+   }
+  ],
+  "expr": "a*b*c/100"
+ },
+ {
+  "name": "Class fill rate",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Attendees",
+    "default": 17.0
+   },
+   {
+    "label": "Capacity",
+    "default": 22.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Peak capacity use",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "People at peak",
+    "default": 96.0
+   },
+   {
+    "label": "Comfort capacity",
+    "default": 120.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Trial conversion",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Joined",
+    "default": 23.0
+   },
+   {
+    "label": "Trials",
+    "default": 58.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Revenue per m\u00b2",
+  "unit": "\u20ac/m\u00b2/month",
+  "fields": [
+   {
+    "label": "Revenue (\u20ac)",
+    "default": 24960.0
+   },
+   {
+    "label": "Area (m\u00b2)",
+    "default": 720.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Trainer session revenue",
+  "unit": "\u20ac/month",
+  "fields": [
+   {
+    "label": "Sessions",
+    "default": 210.0
+   },
+   {
+    "label": "Price (\u20ac)",
+    "default": 45.0
+   }
+  ],
+  "expr": "a*b"
+ },
+ {
+  "name": "Freeze share",
+  "unit": "%",
+  "fields": [
+   {
+    "label": "Frozen members",
+    "default": 34.0
+   },
+   {
+    "label": "Total members",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b*100"
+ },
+ {
+  "name": "Equipment cost per member",
+  "unit": "\u20ac/member/year",
+  "fields": [
+   {
+    "label": "Equipment budget (\u20ac)",
+    "default": 18000.0
+   },
+   {
+    "label": "Members",
+    "default": 640.0
+   }
+  ],
+  "expr": "a/b"
+ },
+ {
+  "name": "Break-even members",
+  "unit": "members",
+  "fields": [
+   {
+    "label": "Fixed costs (\u20ac)",
+    "default": 19600.0
+   },
+   {
+    "label": "Fee (\u20ac)",
+    "default": 39.0
+   },
+   {
+    "label": "Margin (%)",
+    "default": 82.0
+   }
+  ],
+  "expr": "a/(b*c/100)"
+ }
+]
